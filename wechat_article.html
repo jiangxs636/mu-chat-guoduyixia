@@ -1,0 +1,720 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>硕士研究生上岸后，你最需要提前做这几件事</title>
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: -apple-system, "PingFang SC", "Hiragino Sans GB", "Microsoft YaHei", sans-serif;
+      background: #f5f6f8;
+      color: #333;
+      line-height: 1.85;
+    }
+
+    .article-wrapper {
+      max-width: 680px;
+      margin: 0 auto;
+      background: #fff;
+      min-height: 100vh;
+    }
+
+    /* ── 封面 ── */
+    .cover {
+      position: relative;
+      background: linear-gradient(135deg, #1a73e8 0%, #0d47a1 50%, #4a148c 100%);
+      padding: 60px 32px 48px;
+      text-align: center;
+      overflow: hidden;
+    }
+    .cover::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: url("data:image/svg+xml,%3Csvg width='80' height='80' viewBox='0 0 80 80' xmlns='http://www.w3.org/2000/svg'%3E%3Ccircle cx='40' cy='40' r='30' fill='none' stroke='rgba(255,255,255,0.06)' stroke-width='1.5'/%3E%3C/svg%3E") repeat;
+    }
+    .cover-badge {
+      display: inline-block;
+      background: rgba(255,255,255,0.18);
+      border: 1px solid rgba(255,255,255,0.35);
+      border-radius: 20px;
+      padding: 4px 14px;
+      font-size: 12px;
+      color: #fff;
+      letter-spacing: 1px;
+      margin-bottom: 18px;
+    }
+    .cover-title {
+      font-size: 28px;
+      font-weight: 800;
+      color: #fff;
+      line-height: 1.4;
+      margin-bottom: 16px;
+      position: relative;
+    }
+    .cover-subtitle {
+      font-size: 14px;
+      color: rgba(255,255,255,0.8);
+      max-width: 340px;
+      margin: 0 auto 28px;
+    }
+    .cover-illustration {
+      margin: 0 auto;
+      width: 120px;
+      height: 120px;
+      background: rgba(255,255,255,0.12);
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 56px;
+      position: relative;
+    }
+
+    /* ── 文章内容区 ── */
+    .content {
+      padding: 32px 28px 48px;
+    }
+
+    /* ── 开篇引言 ── */
+    .intro-box {
+      background: linear-gradient(135deg, #e8f4fd 0%, #f0f7ff 100%);
+      border-left: 4px solid #1a73e8;
+      border-radius: 0 12px 12px 0;
+      padding: 20px 22px;
+      margin-bottom: 36px;
+      font-size: 15px;
+      color: #1a5276;
+      line-height: 1.9;
+    }
+    .intro-box strong {
+      color: #1a73e8;
+      font-weight: 700;
+    }
+
+    /* ── 章节标题 ── */
+    .section {
+      margin-bottom: 44px;
+    }
+    .section-header {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+      margin-bottom: 18px;
+    }
+    .section-num {
+      width: 36px; height: 36px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 16px; font-weight: 800; color: #fff;
+      flex-shrink: 0;
+    }
+    .num-1 { background: linear-gradient(135deg, #f97316, #ef4444); }
+    .num-2 { background: linear-gradient(135deg, #1a73e8, #1565c0); }
+    .num-3 { background: linear-gradient(135deg, #10b981, #059669); }
+    .num-4 { background: linear-gradient(135deg, #8b5cf6, #6d28d9); }
+    .num-5 { background: linear-gradient(135deg, #f59e0b, #d97706); }
+    .num-6 { background: linear-gradient(135deg, #ec4899, #be185d); }
+    .num-7 { background: linear-gradient(135deg, #06b6d4, #0284c7); }
+
+    .section-title {
+      font-size: 19px;
+      font-weight: 700;
+      color: #1a1a2e;
+    }
+    .section-title em {
+      font-style: normal;
+      font-size: 13px;
+      font-weight: 400;
+      color: #888;
+      margin-left: 8px;
+    }
+
+    /* ── 正文段落 ── */
+    p {
+      font-size: 15px;
+      line-height: 1.9;
+      color: #3a3a4a;
+      margin-bottom: 14px;
+    }
+
+    /* ── 图片 ── */
+    .article-img {
+      width: 100%;
+      border-radius: 12px;
+      margin: 18px 0 22px;
+      display: block;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+    }
+
+    /* ── SVG 插图 ── */
+    .svg-illustration {
+      width: 100%;
+      border-radius: 12px;
+      margin: 18px 0 22px;
+      overflow: hidden;
+      box-shadow: 0 4px 20px rgba(0,0,0,0.06);
+    }
+
+    /* ── 提示框 ── */
+    .tip-box {
+      background: #fff8e1;
+      border: 1px solid #ffe082;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 18px 0;
+      font-size: 14px;
+      color: #5d4037;
+    }
+    .tip-box .tip-title {
+      font-weight: 700;
+      color: #e65100;
+      margin-bottom: 6px;
+      font-size: 14px;
+    }
+
+    .warn-box {
+      background: #fff3f3;
+      border: 1px solid #ffcdd2;
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 18px 0;
+      font-size: 14px;
+      color: #b71c1c;
+    }
+    .warn-box .tip-title { color: #c62828; }
+
+    /* ── 邮件模板 ── */
+    .email-template {
+      background: #f8f9fc;
+      border: 1px solid #e0e3ec;
+      border-radius: 12px;
+      padding: 20px 22px;
+      margin: 18px 0;
+      font-size: 14px;
+      color: #2c3e50;
+      line-height: 1.85;
+    }
+    .email-template .email-header {
+      font-size: 12px;
+      color: #888;
+      margin-bottom: 12px;
+      padding-bottom: 10px;
+      border-bottom: 1px dashed #ddd;
+    }
+
+    /* ── 三件事卡片 ── */
+    .card-group {
+      display: flex;
+      flex-direction: column;
+      gap: 14px;
+      margin: 18px 0;
+    }
+    .card {
+      border-radius: 12px;
+      padding: 18px 20px;
+      position: relative;
+      overflow: hidden;
+    }
+    .card::before {
+      content: '';
+      position: absolute;
+      top: 0; right: 0;
+      width: 60px; height: 60px;
+      border-radius: 0 0 0 60px;
+      opacity: 0.15;
+    }
+    .card-green { background: #f0fdf4; border: 1px solid #bbf7d0; }
+    .card-green::before { background: #22c55e; }
+    .card-blue { background: #eff6ff; border: 1px solid #bfdbfe; }
+    .card-blue::before { background: #3b82f6; }
+    .card-amber { background: #fffbeb; border: 1px solid #fde68a; }
+    .card-amber::before { background: #f59e0b; }
+    .card-title {
+      font-weight: 700;
+      font-size: 15px;
+      margin-bottom: 8px;
+      color: #1a1a2e;
+    }
+    .card-title .card-icon { margin-right: 6px; }
+    .card p { margin: 0; font-size: 14px; }
+
+    /* ── 技能表格 ── */
+    .skill-table {
+      width: 100%;
+      border-collapse: collapse;
+      margin: 18px 0;
+      font-size: 14px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 2px 12px rgba(0,0,0,0.06);
+    }
+    .skill-table thead tr {
+      background: linear-gradient(90deg, #1a73e8, #8b5cf6);
+      color: #fff;
+    }
+    .skill-table th {
+      padding: 12px 16px;
+      text-align: left;
+      font-weight: 600;
+      font-size: 13px;
+    }
+    .skill-table td {
+      padding: 11px 16px;
+      border-bottom: 1px solid #f0f2f5;
+      color: #3a3a4a;
+    }
+    .skill-table tr:last-child td { border-bottom: none; }
+    .skill-table tr:nth-child(even) td { background: #fafbfe; }
+    .priority-5 { color: #ef4444; font-weight: 700; }
+    .priority-4 { color: #f97316; font-weight: 600; }
+    .priority-3 { color: #f59e0b; }
+
+    /* ── 时间轴 ── */
+    .timeline {
+      margin: 22px 0;
+      padding: 0;
+      list-style: none;
+    }
+    .timeline-item {
+      display: flex;
+      gap: 16px;
+      margin-bottom: 20px;
+      align-items: flex-start;
+    }
+    .timeline-dot {
+      width: 44px; height: 44px;
+      border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+      font-size: 20px;
+      flex-shrink: 0;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.12);
+    }
+    .dot-spring { background: linear-gradient(135deg, #4ade80, #22c55e); }
+    .dot-summer { background: linear-gradient(135deg, #fb923c, #ef4444); }
+    .dot-fall   { background: linear-gradient(135deg, #60a5fa, #1a73e8); }
+    .timeline-body { flex: 1; }
+    .timeline-period {
+      font-size: 13px;
+      color: #888;
+      margin-bottom: 6px;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+    .timeline-title {
+      font-size: 16px;
+      font-weight: 700;
+      color: #1a1a2e;
+      margin-bottom: 8px;
+    }
+    .checklist {
+      list-style: none;
+      padding: 0;
+      margin: 0;
+    }
+    .checklist li {
+      font-size: 14px;
+      color: #4a5568;
+      padding: 4px 0;
+      display: flex;
+      align-items: flex-start;
+      gap: 8px;
+    }
+    .checklist li::before {
+      content: '✓';
+      color: #22c55e;
+      font-weight: 700;
+      flex-shrink: 0;
+      margin-top: 1px;
+    }
+
+    /* ── 结尾 ── */
+    .ending {
+      background: linear-gradient(135deg, #1a73e8 0%, #4a148c 100%);
+      border-radius: 16px;
+      padding: 32px 28px;
+      text-align: center;
+      margin-top: 36px;
+      color: #fff;
+    }
+    .ending-title {
+      font-size: 20px;
+      font-weight: 800;
+      margin-bottom: 14px;
+      line-height: 1.5;
+    }
+    .ending-body {
+      font-size: 14px;
+      opacity: 0.88;
+      line-height: 1.9;
+      margin-bottom: 20px;
+    }
+    .ending-emoji { font-size: 36px; margin-bottom: 12px; display: block; }
+
+    /* ── 底部 ── */
+    .footer {
+      text-align: center;
+      padding: 24px 28px;
+      color: #bbb;
+      font-size: 12px;
+      border-top: 1px solid #f0f2f5;
+    }
+    .footer .like-hint {
+      margin-top: 10px;
+      color: #aaa;
+      font-size: 13px;
+    }
+
+    /* ── 分隔线 ── */
+    .divider {
+      height: 1px;
+      background: linear-gradient(90deg, transparent, #e0e3ec, transparent);
+      margin: 36px 0;
+    }
+
+    /* highlight text */
+    .hl { color: #1a73e8; font-weight: 700; }
+    .hl-red { color: #ef4444; font-weight: 700; }
+    .hl-green { color: #059669; font-weight: 700; }
+  </style>
+</head>
+<body>
+<article class="article-wrapper">
+
+  <!-- ── 封面 ── -->
+  <div class="cover">
+    <div class="cover-badge">考研上岸必读</div>
+    <h1 class="cover-title">硕士研究生上岸后<br>你最需要提前做这几件事</h1>
+    <p class="cover-subtitle">4～6个月的黄金缓冲期，用好了比同届提前半年进入状态</p>
+    <div class="cover-illustration">🎓</div>
+  </div>
+
+  <!-- ── 正文 ── -->
+  <div class="content">
+
+    <!-- 引言 -->
+    <div class="intro-box">
+      恭喜你！历经一年甚至更久的备战，终于拿到了那封期待已久的录取通知。
+      但上岸，只是研究生生涯的<strong>起点</strong>——
+      从拟录取到正式开学，通常有 <strong>4～6 个月</strong>的黄金缓冲期。
+      用好这段时间，你会比同届同学至少提前半年进入状态。
+    </div>
+
+    <!-- 图1：封面配图（已生成） -->
+    <img class="article-img"
+         src="article-images/graduate_student_writing_email_2026-04-09T06-08-25.png"
+         alt="研究生准备阶段示意图" />
+
+    <!-- Section 1 -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num num-1">1</div>
+        <div class="section-title">先给自己放个假，但别太久<em>心态篇</em></div>
+      </div>
+      <p>很多同学上岸后会陷入两种极端：一种是"彻底摆烂"，刷剧打游戏一整个暑假；另一种是"过度焦虑"，立刻开始恶补专业知识，还没开学就把自己搞得精疲力竭。</p>
+      <p>正确的做法是：<span class="hl">先给自己 2～4 周的真正休息</span>。去旅行、陪家人、做一件备考期间一直想做但没时间做的事。这不是懈怠，而是蓄力。</p>
+      <div class="tip-box">
+        <div class="tip-title">💡 为什么不能一直摆烂？</div>
+        经历了高强度备考的大脑和身体，需要一段真正的解压期——但研究生是一场<strong>长跑</strong>，那些提前进入状态的人，在入学后的第一次组会上就已经领先你一个身位。
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Section 2 -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num num-2">2</div>
+        <div class="section-title">联系导师：优先级最高的一件事<em>学术篇</em></div>
+      </div>
+      <p>这是所有准备事项里 <span class="hl-red">最重要、最容易被忽视</span> 的一步。很多同学觉得"等开学再说"，殊不知——提前联系的同学，早已悄悄了解了课题方向、拿到了推荐书单，甚至已经进入课题组开始工作。</p>
+
+      <!-- SVG：邮件结构示意 -->
+      <svg class="svg-illustration" viewBox="0 0 640 220" xmlns="http://www.w3.org/2000/svg">
+        <rect width="640" height="220" fill="#f0f7ff" rx="12"/>
+        <!-- 邮件图标 -->
+        <rect x="30" y="40" width="60" height="48" rx="6" fill="#1a73e8" opacity="0.15"/>
+        <path d="M30 46 L60 68 L90 46" fill="none" stroke="#1a73e8" stroke-width="2.5" stroke-linecap="round"/>
+        <text x="70" y="110" font-family="sans-serif" font-size="11" fill="#1a73e8" font-weight="600">导师邮件</text>
+        <!-- 箭头 -->
+        <path d="M108 64 H150" stroke="#94a3b8" stroke-width="1.5" marker-end="url(#arr)" stroke-dasharray="4,3"/>
+        <defs>
+          <marker id="arr" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L0,6 L6,3 z" fill="#94a3b8"/>
+          </marker>
+        </defs>
+        <!-- 内容框 -->
+        <rect x="155" y="28" width="454" height="162" rx="8" fill="#fff" stroke="#dbeafe" stroke-width="1.5"/>
+        <!-- 行 -->
+        <text x="175" y="57" font-family="sans-serif" font-size="12" fill="#64748b">第一段：</text>
+        <rect x="228" y="44" width="200" height="18" rx="4" fill="#e0f2fe"/>
+        <text x="238" y="57" font-family="sans-serif" font-size="11" fill="#0369a1">姓名 · 本科院校 · 专业 · 成绩</text>
+
+        <text x="175" y="87" font-family="sans-serif" font-size="12" fill="#64748b">第二段：</text>
+        <rect x="228" y="74" width="240" height="18" rx="4" fill="#f0fdf4"/>
+        <text x="238" y="87" font-family="sans-serif" font-size="11" fill="#166534">表达感谢与对研究方向的兴趣</text>
+
+        <text x="175" y="117" font-family="sans-serif" font-size="12" fill="#64748b">第三段：</text>
+        <rect x="228" y="104" width="270" height="18" rx="4" fill="#fef9c3"/>
+        <text x="238" y="117" font-family="sans-serif" font-size="11" fill="#713f12">询问推荐书目 · 是否可提前进组</text>
+
+        <text x="175" y="147" font-family="sans-serif" font-size="12" fill="#64748b">总字数：</text>
+        <text x="228" y="147" font-family="sans-serif" font-size="12" fill="#7c3aed" font-weight="700">200 ～ 400 字</text>
+        <text x="175" y="170" font-family="sans-serif" font-size="11" fill="#94a3b8">✓ 语气谦逊自然  ✓ 不要只发"老师好"  ✓ 优先用邮件而非微信</text>
+      </svg>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Section 3 -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num num-3">3</div>
+        <div class="section-title">三类行政手续，一件都不能落<em>手续篇</em></div>
+      </div>
+      <p>这些"跑腿的事"看似繁琐，但错过任何一个，都可能影响你的入学资格或日后生活。</p>
+
+      <div class="card-group">
+        <div class="card card-green">
+          <div class="card-title"><span class="card-icon">📁</span>档案迁移（最重要）</div>
+          <p>收到录取通知书后，凭《调档函》联系原本科院校，通过<strong>机要通道或 EMS 学生档案专递</strong>寄出。<span style="color:#ef4444;font-weight:700;">切记：本人不能自带档案！</span>一旦私自拆封即告失效。时间节点通常是 7～8 月。</p>
+        </div>
+        <div class="card card-blue">
+          <div class="card-title"><span class="card-icon">🏠</span>户口迁移（自愿但值得考虑）</div>
+          <p>迁不迁完全自愿，不影响录取。若毕业后打算在学校所在城市工作落户，提前迁入会省去很多麻烦。凭录取通知书到户籍所在派出所办理《户口迁移证》即可。</p>
+        </div>
+        <div class="card card-amber">
+          <div class="card-title"><span class="card-icon">🏛️</span>党/团组织关系转接</div>
+          <p>党员需开具纸质《组织关系介绍信》；团员通过"智慧团建"系统线上操作。这两件事都有明确截止时间，<strong>别拖到开学前一天</strong>。</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Section 4 -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num num-4">4</div>
+        <div class="section-title">学术启动：比你想象的更早<em>科研篇</em></div>
+      </div>
+      <p>研究生的核心是"研究"，而不是"上课考试"——这个思维转变，越早完成越好。</p>
+
+      <!-- SVG：阅读路径示意 -->
+      <svg class="svg-illustration" viewBox="0 0 640 160" xmlns="http://www.w3.org/2000/svg">
+        <rect width="640" height="160" fill="#faf5ff" rx="12"/>
+        <defs>
+          <marker id="arr2" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto">
+            <path d="M0,0 L0,6 L6,3 z" fill="#8b5cf6"/>
+          </marker>
+        </defs>
+        <!-- 步骤1 -->
+        <rect x="24" y="44" width="140" height="72" rx="10" fill="#ede9fe" stroke="#c4b5fd" stroke-width="1.5"/>
+        <text x="94" y="72" font-family="sans-serif" font-size="14" fill="#6d28d9" font-weight="700" text-anchor="middle">Step 1</text>
+        <text x="94" y="90" font-family="sans-serif" font-size="11" fill="#5b21b6" text-anchor="middle">精读博士论文绪论</text>
+        <text x="94" y="106" font-family="sans-serif" font-size="10" fill="#7c3aed" text-anchor="middle">4～6篇，建立宏观认知</text>
+        <!-- 箭头 -->
+        <path d="M168 80 H220" stroke="#8b5cf6" stroke-width="2" marker-end="url(#arr2)"/>
+        <!-- 步骤2 -->
+        <rect x="222" y="44" width="148" height="72" rx="10" fill="#ddd6fe" stroke="#a78bfa" stroke-width="1.5"/>
+        <text x="296" y="72" font-family="sans-serif" font-size="14" fill="#6d28d9" font-weight="700" text-anchor="middle">Step 2</text>
+        <text x="296" y="90" font-family="sans-serif" font-size="11" fill="#5b21b6" text-anchor="middle">粗读近年前沿论文</text>
+        <text x="296" y="106" font-family="sans-serif" font-size="10" fill="#7c3aed" text-anchor="middle">30～50篇，了解研究热点</text>
+        <!-- 箭头 -->
+        <path d="M374 80 H426" stroke="#8b5cf6" stroke-width="2" marker-end="url(#arr2)"/>
+        <!-- 步骤3 -->
+        <rect x="428" y="44" width="188" height="72" rx="10" fill="#c4b5fd" stroke="#8b5cf6" stroke-width="1.5"/>
+        <text x="522" y="72" font-family="sans-serif" font-size="14" fill="#3b0764" font-weight="700" text-anchor="middle">Step 3</text>
+        <text x="522" y="90" font-family="sans-serif" font-size="11" fill="#3b0764" text-anchor="middle">安装 Zotero / EndNote</text>
+        <text x="522" y="106" font-family="sans-serif" font-size="10" fill="#4c1d95" text-anchor="middle">建立文献库，从第一篇就整理</text>
+        <!-- 标题 -->
+        <text x="320" y="22" font-family="sans-serif" font-size="12" fill="#6d28d9" font-weight="600" text-anchor="middle">推荐文献阅读路径</text>
+      </svg>
+
+      <div class="tip-box">
+        <div class="tip-title">📌 额外建议：浏览培养方案</div>
+        在学校研究生院官网找到本专业培养方案，了解总学分要求、课程分布、中期考核时间和答辩节点。结合导师方向提前规划选课，避免开学后"乱选"浪费宝贵学分。
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Section 5 -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num num-5">5</div>
+        <div class="section-title">技能储备：黄金窗口期，抓紧学<em>技能篇</em></div>
+      </div>
+      <p>研究生阶段几乎每个人都会用到以下技能，但进入研究生后再学往往已经"来不及"——组会、实验、论文、课程会把你的时间切得七零八落。</p>
+
+      <table class="skill-table">
+        <thead>
+          <tr>
+            <th>技能</th>
+            <th>优先级</th>
+            <th>适用方向</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Python / R</td>
+            <td class="priority-5">★★★★★</td>
+            <td>理工科、社科数据分析</td>
+          </tr>
+          <tr>
+            <td>学术英语精读</td>
+            <td class="priority-5">★★★★★</td>
+            <td>所有方向</td>
+          </tr>
+          <tr>
+            <td>驾照</td>
+            <td class="priority-4">★★★★</td>
+            <td>所有人（现在报名最合适！）</td>
+          </tr>
+          <tr>
+            <td>PPT 表达 / 数据可视化</td>
+            <td class="priority-3">★★★</td>
+            <td>组会汇报、答辩必用</td>
+          </tr>
+          <tr>
+            <td>Git + Linux 基础</td>
+            <td class="priority-3">★★★</td>
+            <td>有编程需求的理工科</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <div class="warn-box">
+        <div class="tip-title">🚗 特别提醒：现在就去报驾照！</div>
+        考驾照需要约 2～3 个月时间。从 5 月确认录取后就报名，力争 8 月开学前拿到——进入研究生阶段后，组会、实验等事情多，再想抽时间几乎不可能。
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Section 6 -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num num-6">6</div>
+        <div class="section-title">联系师兄师姐：最值钱的情报来源<em>人脉篇</em></div>
+      </div>
+      <p>同课题组的在读研究生，是你在正式入学前能接触到的<span class="hl">最重要资源</span>。他们踩过的坑、走过的弯路，是任何攻略帖都给不了你的真实情报。</p>
+
+      <!-- SVG：问题清单 -->
+      <svg class="svg-illustration" viewBox="0 0 640 200" xmlns="http://www.w3.org/2000/svg">
+        <rect width="640" height="200" fill="#fff0f8" rx="12"/>
+        <text x="320" y="30" font-family="sans-serif" font-size="13" fill="#be185d" font-weight="700" text-anchor="middle">重点问师兄师姐的 5 件事</text>
+        <!-- item -->
+        <circle cx="42" cy="64" r="14" fill="#ec4899" opacity="0.8"/>
+        <text x="42" y="69" font-family="sans-serif" font-size="11" fill="#fff" font-weight="700" text-anchor="middle">1</text>
+        <text x="64" y="69" font-family="sans-serif" font-size="12" fill="#3a3a4a">导师平时的沟通风格（邮件 / 微信 / 面谈？频率？）</text>
+
+        <circle cx="42" cy="98" r="14" fill="#ec4899" opacity="0.7"/>
+        <text x="42" y="103" font-family="sans-serif" font-size="11" fill="#fff" font-weight="700" text-anchor="middle">2</text>
+        <text x="64" y="103" font-family="sans-serif" font-size="12" fill="#3a3a4a">实验室组会频率、汇报形式与氛围</text>
+
+        <circle cx="42" cy="132" r="14" fill="#ec4899" opacity="0.6"/>
+        <text x="42" y="137" font-family="sans-serif" font-size="11" fill="#fff" font-weight="700" text-anchor="middle">3</text>
+        <text x="64" y="137" font-family="sans-serif" font-size="12" fill="#3a3a4a">研究生生活最大的挑战是什么？</text>
+
+        <circle cx="42" cy="166" r="14" fill="#ec4899" opacity="0.5"/>
+        <text x="42" y="171" font-family="sans-serif" font-size="11" fill="#fff" font-weight="700" text-anchor="middle">4</text>
+        <text x="64" y="171" font-family="sans-serif" font-size="12" fill="#3a3a4a">哪些课特别值得选？哪些课可以战略性放弃？</text>
+
+        <!-- 第5条 -->
+        <circle cx="362" cy="98" r="14" fill="#ec4899" opacity="0.55"/>
+        <text x="362" y="103" font-family="sans-serif" font-size="11" fill="#fff" font-weight="700" text-anchor="middle">5</text>
+        <text x="384" y="103" font-family="sans-serif" font-size="12" fill="#3a3a4a">开学后有什么需要特别注意的坑？</text>
+      </svg>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- Section 7 -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num num-7">7</div>
+        <div class="section-title">照顾好自己的身体和心理<em>健康篇</em></div>
+      </div>
+      <p>这件事说起来容易，真正执行的人并不多。</p>
+      <p><span class="hl">做一次全面体检。</span> 建议在学校要求的入学体检之前，自己先去做一次：血常规、心电图、肝功能、胸部 X 光……了解自己的身体基线数据，有隐患趁早处理，比进了学校再折腾要轻松得多。</p>
+      <p><span class="hl">建立规律的运动习惯。</span> 研究生阶段久坐是常态，颈椎、腰椎问题是"职业病"。现在开始每天保持 30 分钟有氧运动，不是为了好看，是为了三年后你的身体还撑得住高强度的科研节奏。</p>
+
+      <div class="tip-box">
+        <div class="tip-title">🧠 静下来想一个问题</div>
+        <strong>我为什么读研？</strong> 三年后想成为什么样的人？毕业后是就业还是读博？研究生期间最想拿到什么成果？方向清晰了，才能在每一个选择节点上做出不后悔的决定。
+      </div>
+    </div>
+
+    <div class="divider"></div>
+
+    <!-- 时间轴总结 -->
+    <div class="section">
+      <div class="section-header">
+        <div class="section-num" style="background:linear-gradient(135deg,#1a73e8,#4a148c)">📅</div>
+        <div class="section-title">研0 黄金期行动时间轴</div>
+      </div>
+
+      <ul class="timeline">
+        <li class="timeline-item">
+          <div class="timeline-dot dot-spring">🌱</div>
+          <div class="timeline-body">
+            <div class="timeline-period">3～4 月 · 拟录取后</div>
+            <div class="timeline-title">确认资格，主动出击</div>
+            <ul class="checklist">
+              <li>发邮件联系导师，做自我介绍</li>
+              <li>加入学校/院系官方新生群</li>
+              <li>联系本科院校准备档案迁移材料</li>
+              <li>适当放松，好好休息 2～4 周</li>
+            </ul>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <div class="timeline-dot dot-summer">☀️</div>
+          <div class="timeline-body">
+            <div class="timeline-period">5～6 月 · 毕业季</div>
+            <div class="timeline-title">完成本科，提前布局</div>
+            <ul class="checklist">
+              <li>完成本科毕业论文与答辩</li>
+              <li>立刻报名考驾照（此时是最佳时机！）</li>
+              <li>按导师推荐开始阅读文献</li>
+              <li>安装 Zotero / EndNote，建立文献库</li>
+              <li>开始系统学习 Python 或必备技能</li>
+            </ul>
+          </div>
+        </li>
+        <li class="timeline-item">
+          <div class="timeline-dot dot-fall">🍂</div>
+          <div class="timeline-body">
+            <div class="timeline-period">7～8 月 · 备战开学</div>
+            <div class="timeline-title">办齐手续，万事俱备</div>
+            <ul class="checklist">
+              <li>完成档案迁移（最迟 8 月前）</li>
+              <li>视情况办理户口迁移证</li>
+              <li>转接党/团组织关系</li>
+              <li>联系师兄师姐了解课题组</li>
+              <li>完成入学体检，准备好所有报到材料</li>
+              <li>调整作息，规律运动</li>
+            </ul>
+          </div>
+        </li>
+      </ul>
+    </div>
+
+    <!-- 结尾 -->
+    <div class="ending">
+      <span class="ending-emoji">🎓</span>
+      <div class="ending-title">研究生的起跑线，<br>在你收到录取通知的那一刻就开始了</div>
+      <p class="ending-body">那些提前联系了导师、读了文献、把手续办完了的人，开学第一天走进实验室的眼神，和什么都没做的人，是完全不同的。<br><br>愿你用好这段难得的时光，从容开启人生的新一章。</p>
+    </div>
+
+  </div>
+
+  <!-- 底部 -->
+  <div class="footer">
+    <p>— 研途有你，加油向前 —</p>
+    <p class="like-hint">觉得有用？分享给刚上岸的朋友吧 ❤️</p>
+  </div>
+
+</article>
+</body>
+</html>
